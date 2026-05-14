@@ -10,8 +10,7 @@ import javafx.fxml.Initializable;
 
 /**
  * FXML Controller class
- *
- * @author douglas
+ 
  */
 public class TelaCadastroProdutosController implements Initializable {
 
